@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Persona</title>
+</head>
+<body>
+    <form action="" method="post">
+        <table border="1" width="400" align="center" cellpadding="5">
+            <tr>
+                <td colspan="2" align="center">
+                    <h3>DATOS DE LA PERSONA</h3>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="nombre">Nombre</label></td>
+                <td><input type="text" id="nombre" name="nombre" required></td>
+            </tr>
+            <tr>
+                <td><label for="apellidos">Apellidos</label></td>
+                <td><input type="text" id="apellidos" name="apellidos" required></td>
+            </tr>
+            <tr>
+                <td><label for="edad">Edad</label></td>
+                <td><input type="number" id="edad" name="edad" min="0" required></td>
+            </tr>
+            <tr>
+                <td>Género</td>
+                <td>
+                    <input type="radio" id="masculino" name="genero" value="Masculino" required>
+                    <label for="masculino">Masculino</label>
+                    <input type="radio" id="femenino" name="genero" value="Femenino">
+                    <label for="femenino">Femenino</label>
+                    <input type="radio" id="otro" name="genero" value="Otro">
+                    <label for="otro">Otro</label>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Registrar Persona">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
